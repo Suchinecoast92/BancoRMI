@@ -1,0 +1,6 @@
+com\mycompany\bancormi\BancoRMI.class
+com\mycompany\bancormi\ClienteBanco.class
+com\mycompany\bancormi\ImplementacionBanco.class
+com\mycompany\bancormi\ConexionBD.class
+com\mycompany\bancormi\IBanco.class
+com\mycompany\bancormi\Cliente.class
